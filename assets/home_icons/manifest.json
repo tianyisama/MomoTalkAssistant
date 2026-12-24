@@ -6,5 +6,9 @@
   "handset_flat": {
     "file": "handset_flat.png",
     "threshold": 0.83
+  },
+  "handset_voice": {
+    "file": "handset_voice.png",
+    "threshold": 0.83
   }
 }
